@@ -5,8 +5,10 @@ http://jekyll-windows.juthilo.com/
 
 ### Upgrade to Jekyll 2.x
 
+https://github.com/griffio/solved-by-flexbox/tree/develop
+
 Pygments gem uses python works with python 2.5
-Use Rouge instead
+Use Rouge instead - _config.yaml
 
 Remove old gems with command
 
