@@ -8,7 +8,7 @@ http://jekyll-windows.juthilo.com/
 https://github.com/griffio/solved-by-flexbox/tree/develop
 
 Pygments gem uses python works with python 2.5
-Use Rouge instead - _config.yaml
+Use Rouge instead - _config.yaml add highlighter: rouge
 
 Remove old gems with command
 
